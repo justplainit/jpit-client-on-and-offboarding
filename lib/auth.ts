@@ -64,5 +64,10 @@ export const authConfig: NextAuthConfig = {
       return true;
     },
   },
+  /**
+   * Allow Auth.js to trust the incoming host header so deployments
+   * on preview/custom domains don't need additional env config.
+   */
+  trustHost: true,
 };
 
