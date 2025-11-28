@@ -1,6 +1,7 @@
 import { ProcessTicket } from "@/types";
 
 const MS_TEAMS_WEBHOOK_URL =
+  process.env.MS_TEAMS_WEBHOOK_URL ||
   "https://justplainitsa.webhook.office.com/webhookb2/02ea2eda-7f2f-4eef-943b-2971ebdc23da@c162e6ea-37a7-4677-a220-f5952d5e111a/IncomingWebhook/ea413c058e5f4e489d0555eeaebad665/048c4d68-6ed3-4e2c-8751-e9a0ce18bbf9/V2xPAmdXkn3PUwTIZ-lwIEaPfrrGfMXP7P5bhH-y-qP8U1";
 
 export interface NotificationRecord {
